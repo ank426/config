@@ -196,7 +196,7 @@ return {
           return vim.iter({
             {
               "# ruff: noqa: B905, E741, F401, F403, F405, I001, UP006, UP007, UP029, UP045, ANN001, ANN002, ANN003, ANN201, ANN202, ANN204, ANN205, ANN206, ANN401",
-              "# ty: ignore[empty-body, invalid-assignment, invalid-return-type, unresolved-attribute, unused-ignore-comment]",
+              "# ty: ignore[empty-body, invalid-assignment, invalid-return-type, missing-attribute, missing-union-attribute, unused-ignore-comment]",
               "",
             },
             vim.list_slice(default_imports, 1, 7),
@@ -327,6 +327,7 @@ return {
     --   end)
     -- end
 
+    vim.opt.foldmethod = "manual"
     vim.opt.signcolumn = "auto:1-9"
 
     vim.keymap.set("n", "<leader>c", "<cmd>Leet console<cr>")

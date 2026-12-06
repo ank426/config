@@ -229,6 +229,8 @@ if status is-interactive
     alias rg='rg --color=always'
     alias tldr='tldr --color always'
     alias tree='CLICOLOR_FORCE=true command tree -a --dirsfirst' # using CLICOLOR_FORCE instead of -C allows disabling with -n
+    alias xxd='xxd -R always'
+
     alias git-tree='git ls-tree -r --name-only HEAD | tree --fromfile'
 
     alias anki='QTWEBENGINE_CHROMIUM_FLAGS="--disable-gpu" box.sh anki'

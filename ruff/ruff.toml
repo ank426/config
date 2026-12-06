@@ -18,6 +18,7 @@ select = [
     "SIM", # flake8-simplify
     "I",   # isort
     "ANN", # flake8-annotations
+    "ARG", # flake8-unused-arguments
 ]
 
 [lint.isort]
